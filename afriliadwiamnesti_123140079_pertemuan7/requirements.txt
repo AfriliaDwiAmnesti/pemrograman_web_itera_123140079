@@ -1,0 +1,11 @@
+pyramid>=2.0.2
+waitress>=3.0.0
+sqlalchemy>=2.0.31
+psycopg2-binary>=2.9.10
+alembic>=1.13.0
+marshmallow>=3.19.0,<4.0.0
+python-dotenv>=1.0.0
+pyramid_tm>=2.5
+zope.sqlalchemy>=3.1
+pytest>=7.4.0
+webtest>=3.0.0
